@@ -8,6 +8,7 @@ import LeanSVM.Runtime
 import LeanSVM.Rodata
 import LeanSVM.Const
 import LeanSVM.Loop
+import LeanSVM.Sdk
 import LeanSVM.Input
 import LeanSVM.Math
 import LeanSVM.CPI
