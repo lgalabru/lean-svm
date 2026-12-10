@@ -16,3 +16,4 @@ import Examples.TypedPerpPool
 import Examples.Issue48Regression
 import Examples.CertifyRegression
 import Examples.ConstLoop
+import Examples.UploadHash

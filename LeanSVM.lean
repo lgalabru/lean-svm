@@ -7,6 +7,7 @@ import LeanSVM.Ed25519
 import LeanSVM.Runtime
 import LeanSVM.Const
 import LeanSVM.Loop
+import LeanSVM.Sdk
 import LeanSVM.Input
 import LeanSVM.Math
 import LeanSVM.CPI
